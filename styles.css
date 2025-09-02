@@ -14,6 +14,16 @@ body{
     border-radius: 10px;
 
 }
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: brown;
+
+}
+
+
 
 #aboutus {
     text-align: center;
@@ -225,6 +235,7 @@ nav {
     column-gap: 40px;
     margin-top: 20px;
     margin-right: 40px;
+    text-decoration: none;
 
 
 }

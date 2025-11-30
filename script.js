@@ -62,13 +62,13 @@ let screenEl = document.getElementById("screen")
 screenEl.textContent = "we'r family"
 
 // contact
-document.addEventListener("DOMContentLoaded", function () {
-    let namemEl = document.getElementById("namem");
-    let submitmEl = document.getElementById("submitm");
-    let spacemEl = document.getElementById("spacem");
+// document.addEventListener("DOMContentLoaded", function () {
+//     let namemEl = document.getElementById("namem");
+//     let submitmEl = document.getElementById("submitm");
+//     let spacemEl = document.getElementById("spacem");
 
-    submitmEl.addEventListener("click", function () {
-        spacemEl.textContent = "ho gya";
-    });
-});
+//     submitmEl.addEventListener("click", function () {
+//         spacemEl.textContent = "ho gya";
+//     });
+// });
 

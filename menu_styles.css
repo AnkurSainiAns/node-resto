@@ -1,5 +1,7 @@
 body{
-    min-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1.5rem;
 }
 #box{
     display: flex;
@@ -68,7 +70,7 @@ body{
     height: 700px;
     width: 700px;
     border: 1px solid black;
-    background-image: url(images/menu-img/1.png);
+    background-image: url(images/menu-img/one.png);
     background-size: cover;
     margin-top: 150px;
     
@@ -77,7 +79,7 @@ body{
     height: 700px;
     width: 700px;
     border: 1px solid black;
-    background-image: url(images/menu-img/2.png);
+    background-image: url(images/menu-img/two.png);
     background-size: cover;
     margin-top: 150px;
 }
@@ -85,7 +87,7 @@ body{
     height: 700px;
     width: 700px;
     border: 1px solid black;
-    background-image: url(images/menu-img/3.png);
+    background-image: url(images/menu-img/three.png);
     background-size: cover;
     margin-top: 250px;
 }
@@ -111,13 +113,13 @@ body{
     background-size: cover;
 }
 #m1img3{
-    background-image: url(images/starts/Corn\ Chaat.png);
+    background-image: url(images/starts/CornChaat.png);
     width: 200px;
     height: 120px;
     background-size: cover;/
 }
 #m1img4{
-    background-image: url(images/starts/Vegetable\ Spring\ Rolls.png);
+    background-image: url(images/starts/VegetableSpringRolls.png);
     width: 200px;
     height: 120px;
     background-size: cover;
@@ -142,25 +144,25 @@ button{
 
 /* 2 */
 #m2img1{
-    background-image: url(images/soup/Tomato\ Soup.png);
+    background-image: url(images/soup/TomatoSoup.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m2img2{
-    background-image: url(images/soup/Greek\ Salad.png);
+    background-image: url(images/soup/GreekSalad.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m2img3{
-    background-image: url(images/soup/Beetroot\ Salad.png);
+    background-image: url(images/soup/BeetrootSalad.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m2img4{
-    background-image: url(images/soup/Vegetable\ Salad.png);
+    background-image: url(images/soup/VegetableSalad.png);
     width: 200px;
     height: 120px;
     background-size: cover;
@@ -182,37 +184,37 @@ gap: 50px;
 
 /* m3 */
 #m3img1{
-    background-image: url(images/main-course/Paneer\ Butter\ Masala.png);
+    background-image: url(images/main-course/PaneerButterMasala.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m3img2{
-    background-image: url(images/main-course/Dal\ Tadka.png);
+    background-image: url(images/main-course/DalTadka.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m3img3{
-    background-image: url(images/main-course/Chole\ Bhature.png);
+    background-image: url(images/main-course/CholeBhature.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m3img4{
-    background-image: url(images/main-course/Vegetable\ Kofta\ Curry.png);
+    background-image: url(images/main-course/VegetableKoftaCurry.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m3img5{
-    background-image: url(images/main-course/Stuffed\ Capsicum.png);
+    background-image: url(images/main-course/StuffedCapsicum.png);
     width: 200px;
     height: 120px;
     background-size: cover;
 }
 #m3img6{
-    background-image: url(images/main-course/Veg\ Jaipuri.png);
+    background-image: url(images/main-course/VegJaipuri.png);
     width: 200px;
     height: 120px;
     background-size: cover;
@@ -220,49 +222,49 @@ gap: 50px;
 /* m4 */
 
 #m4img1{
-    background-image: url(images/Specials/Rose\ Falooda.png);
+    background-image: url(images/Specials/RoseFalooda.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m4img2{
-    background-image: url(images/Specials/Malai\ Kofta\ Royal.png);
+    background-image: url(images/Specials/MalaiKoftaRoyal.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m4img3{
-    background-image: url(images/Specials/Tandoori\ Broccoli.png);
+    background-image: url(images/Specials/TandooriBroccoli.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m4img4{
-    background-image: url(images/Specials/Kesar\ Badam\ Milk.png);
+    background-image: url(images/Specials/KesarBadamMilk.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m4img5{
-    background-image: url(images/Specials/Paneer\ Tikka\ Biryani.png);
+    background-image: url(images/Specials/PaneerTikkaBiryani.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m4img6{
-    background-image: url(images/Specials/Zafrani\ Veg\ Biryani.png);
+    background-image: url(images/Specials/ZafraniVegBiryani.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m4img7{
-    background-image: url(images/Specials/Kadhai\ Paneer.png);
+    background-image: url(images/Specials/KadhaiPaneer.png);
     width: 250px;
     height: 200px;
     background-size: cover;
@@ -271,7 +273,7 @@ gap: 50px;
 
 /* m5 */
 #m5img1{
-    background-image: url(images/Desserts/Gulab\ Jamun.png);
+    background-image: url(images/Desserts/GulabJamun.png);
     width: 250px;
     height: 200px;
     background-size: cover;
@@ -285,21 +287,21 @@ gap: 50px;
     margin-top: 20px;
 }
 #m5img3{
-    background-image: url(images/Desserts/Fruit\ Custard.png);
+    background-image: url(images/Desserts/FruitCustard.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m5img4{
-    background-image: url(images/Desserts/Matka\ Kulfi.png);
+    background-image: url(images/Desserts/MatkaKulfi.png);
     width: 250px;
     height: 200px;
     background-size: cover;
     margin-top: 20px;
 }
 #m5img5{
-    background-image: url(images/Desserts/Chocolate\ Lava\ Cake.png);
+    background-image: url(images/Desserts/ChocolateLavaCake.png);
     width: 250px;
     height: 200px;
     background-size: cover;
@@ -309,7 +311,7 @@ gap: 50px;
 
 /* 6 */
 #m6img1{
-    background-image: url(images/Beverages/Masala\ Chai.png);
+    background-image: url(images/Beverages/MasalaChai.png);
     width: 250px;
     height: 200px;
     background-size: cover;
@@ -317,7 +319,7 @@ gap: 50px;
 }
 
 #m6img2{
-    background-image: url(images/Beverages/Filter\ Coffee.png);
+    background-image: url(images/Beverages/FilterCoffee.png);
     width: 250px;
     height: 200px;
     background-size: cover;
@@ -325,7 +327,7 @@ gap: 50px;
 }
 
 #m6img3{
-    background-image: url(images/Beverages/Fresh\ Lime\ Soda.png);
+    background-image: url(images/Beverages/FreshLimeSoda.png);
     width: 250px;
     height: 200px;
     background-size: cover;
@@ -333,7 +335,7 @@ gap: 50px;
 }
 
 #m6img4{
-    background-image: url(images/Beverages/Mojito\ Cooler.png);
+    background-image: url(images/Beverages/MojitoCooler.png);
     width: 250px;
     height: 200px;
     background-size: cover;
